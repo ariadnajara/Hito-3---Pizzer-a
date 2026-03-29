@@ -1,22 +1,24 @@
-import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
-// import Home from "./views/Home";
-import RegisterPage from "./views/RegisterPage";
-// import LoginPage from "./views/LoginPage";
+import Navbar from "./components/Navbar";
+import Cart from "./components/Cart";
+// import Home from "./components/Home";
+// import LoginPage from "./components/Login";
+// import RegisterPage from "./components/Register";
 
-function App() {
+const App = () => {
   return (
-    <div className="d-flex flex-column min-vh-100">
+    <div>
       <Navbar />
-      
-      {/* Ve probando uno a la vez comentando y descomentando */}
+
       {/* <Home /> */}
-      <RegisterPage /> 
+      {/* <RegisterPage /> */}
       {/* <LoginPage /> */}
+
+      <Cart />
 
       <Footer />
     </div>
   );
-}
+};
 
 export default App;

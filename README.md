@@ -1,16 +1,74 @@
-# React + Vite
+# 🍕 Pizzería Mamma Mía - Hito 3
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Proyecto desarrollado con React + Vite como parte del desafío de Desafío Latam.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Descripción
 
-## React Compiler
+Aplicación web de una pizzería que permite visualizar distintas pizzas disponibles y simular un carrito de compras dinámico.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+En este hito se implementa la renderización dinámica de componentes y la gestión de estado para el carrito.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tecnologías utilizadas
+
+* React
+* Vite
+* JavaScript 
+* Bootstrap
+
+---
+
+
+
+## 📁 Estructura del proyecto
+
+```
+src/
+├── assets/          # Imágenes locales
+├── components/
+│   ├── Navbar.jsx
+│   ├── Footer.jsx
+│   ├── Header.jsx
+│   ├── CardPizza.jsx
+│   ├── Cart.jsx
+├── data/
+│   └── pizzas.js
+├── views/
+│   └── Home.jsx
+├── App.jsx
+├── main.jsx
+```
+---
+
+## 🛒 Carrito de compras
+
+* Renderizado dinámico del carrito
+* Aumentar y disminuir cantidad de productos
+* Eliminación automática si la cantidad llega a 0
+* Cálculo del total con `.reduce()`
+* Visualización de:
+
+  * Imagen
+  * Nombre
+  * Ingredientes
+  * Precio
+
+---
+
+## 📸 Captura del proyecto
+
+<img width="1058" height="658" alt="image" src="https://github.com/user-attachments/assets/35588a20-5a49-44b6-9b3e-5e1abc7075c3" />
+
+---
+
+## 👩‍💻 Autora
+
+Ariadna Jara Delgado - Desafio Latam 2026
+
+---
+
+
+---
